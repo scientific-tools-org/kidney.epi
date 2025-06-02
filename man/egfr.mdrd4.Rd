@@ -8,7 +8,7 @@ egfr.mdrd4(
   creatinine,
   age,
   sex,
-  ethnicity,
+  ethnicity = NA,
   creatinine_units = "micromol/l",
   creatinine_method = "non-IDMS",
   label_afroamerican = c("Afroamerican"),

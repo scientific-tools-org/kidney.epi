@@ -27,7 +27,7 @@
 
     <a class="navbar-brand me-2" href="../index.html">kidney.epi</a>
 
-    <small class="nav-text text-muted me-auto" data-bs-toggle="tooltip" data-bs-placement="bottom" title="">1.3.0</small>
+    <small class="nav-text text-muted me-auto" data-bs-toggle="tooltip" data-bs-placement="bottom" title="">1.4.0</small>
 
 
     <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbar" aria-controls="navbar" aria-expanded="false" aria-label="Toggle navigation">
@@ -67,7 +67,7 @@
 <a href="https://Scientific-Tools.Org" class="external-link">Scientific-Tools.Org</a>
 </h4>
             
-            <h4 data-toc-skip class="date">2025-03-31</h4>
+            <h4 data-toc-skip class="date">2025-05-31</h4>
       
 
       <div class="d-none name"><code>gfr.Rmd</code></div>
@@ -88,7 +88,7 @@ different equations.</p>
 (<em>see description in documentation</em>).</li>
 </ul>
 <div class="sourceCode" id="cb1"><pre class="downlit sourceCode r">
-<code class="sourceCode R"><span><span class="kw"><a href="https://rdrr.io/r/base/library.html" class="external-link">library</a></span><span class="op">(</span><span class="va"><a href="https://Scientific-Tools.Org/support-us/" class="external-link">kidney.epi</a></span><span class="op">)</span></span>
+<code class="sourceCode R"><span><span class="kw"><a href="https://rdrr.io/r/base/library.html" class="external-link">library</a></span><span class="op">(</span><span class="va"><a href="https://Scientific-Tools.Org/" class="external-link">kidney.epi</a></span><span class="op">)</span></span>
 <span><span class="co">#&gt; The kidney.epi package is made with care by the research consultancy Scientific-Tools.Org.</span></span>
 <span><span class="co">#&gt; Contact us at https://Scientific-Tools.Org or via 'maintainer("kidney.epi")' for data analysis or software development.</span></span>
 <span><span class="fu"><a href="https://rdrr.io/r/utils/head.html" class="external-link">head</a></span><span class="op">(</span><span class="va">ckd.data</span><span class="op">)</span></span>
@@ -111,7 +111,7 @@ equations either for a single patient or for a dataset.</p>
 <code><a href="../reference/egfr.ckdepi.cr.2021.html">egfr.ckdepi.cr.2021()</a></code> and its alias
 <code><a href="../reference/egfr.ckdepi.cr.html">egfr.ckdepi.cr()</a></code><br>
 </li>
-<li>CKD-EPI 2021 cystatin-based: function
+<li>CKD-EPI 2021 creatinine-cystatin C-based: function
 <code><a href="../reference/egfr.ckdepi.cr_cys.2021.html">egfr.ckdepi.cr_cys.2021()</a></code><br>
 </li>
 <li>CKD-EPI 2009 creatinine-based: function
@@ -135,9 +135,20 @@ function <code><a href="../reference/egfr.ekfc.cr.html">egfr.ekfc.cr()</a></code
 </li>
 <li>MDRD: function <code><a href="../reference/egfr.mdrd4.html">egfr.mdrd4()</a></code><br>
 </li>
-<li>Lund-Malmö: function <code><a href="../reference/egfr.lm.cr.html">egfr.lm.cr()</a></code><br>
+<li>Berlin Initiative Study (BIS) creatinine-based (BIS1): function
+<code><a href="../reference/egfr.bis.cr.html">egfr.bis.cr()</a></code><br>
 </li>
-<li>Schwartz: function <code><a href="../reference/egfr.schwartz.html">egfr.schwartz()</a></code><br>
+<li>BIS creatinine-cystatin C-based (BIS2): function
+<code><a href="../reference/egfr.bis.cr_cys.html">egfr.bis.cr_cys()</a></code><br>
+</li>
+<li>Schwartz “bedside” creatinine-based: function
+<code><a href="../reference/egfr.schwartz.cr.html">egfr.schwartz.cr()</a></code><br>
+</li>
+<li>Schwartz cystatin C-based: function
+<code><a href="../reference/egfr.schwartz.cys.html">egfr.schwartz.cys()</a></code><br>
+</li>
+<li>Schwartz creatinine, cystatin C, and BUN based: function
+<code><a href="../reference/egfr.schwartz.cr_cys.html">egfr.schwartz.cr_cys()</a></code><br>
 </li>
 <li>Chronic Kidney Disease in Children (CKiD) U25 creatinine-based
 equation <code><a href="../reference/egfr.ckid_u25.cr.html">egfr.ckid_u25.cr()</a></code><br>
@@ -145,7 +156,16 @@ equation <code><a href="../reference/egfr.ckid_u25.cr.html">egfr.ckid_u25.cr()</
 <li>CKiD U25 cystatin-based equation
 <code><a href="../reference/egfr.ckid_u25.cys.html">egfr.ckid_u25.cys()</a></code><br>
 </li>
-<li>more is underway. <a href="https://Scientific-Tools.Org" class="external-link">Scientific-Tools.Org</a> provides
+<li>Cockcroft-Gault creatinine-based equation: <code><a href="../reference/egfr.cg.cr.html">egfr.cg.cr()</a></code>
+(even if it calculates creatinine clearance, the ‘egfr’ is used in the
+function name)<br>
+</li>
+<li>Functions for batched equations application:
+<code><a href="../reference/egfr.all_adults.cr.html">egfr.all_adults.cr()</a></code>, <code><a href="../reference/egfr.all_adults.cys.html">egfr.all_adults.cys()</a></code>,
+<code><a href="../reference/egfr.all_adults.cr_cys.html">egfr.all_adults.cr_cys()</a></code> - return a data frame with columns
+representing different eGFR equations<br>
+</li>
+<li>more is underway. <a href="https://Scientific-Tools.Org/" class="external-link">Scientific-Tools.Org</a> provides
 research and consulting services for policy makers, industry,
 scientists, patient organizations, and citizens. This package is
 developed in our free time or with <a href="https://Scientific-Tools.Org/support-us/" class="external-link">your support</a>.</li>
@@ -215,19 +235,25 @@ following syntax:</p>
 <span>  creatinine <span class="op">=</span> <span class="va">mydata</span><span class="op">$</span><span class="va">cr</span>, age <span class="op">=</span> <span class="va">mydata</span><span class="op">$</span><span class="va">age</span>,</span>
 <span>  sex <span class="op">=</span> <span class="va">mydata</span><span class="op">$</span><span class="va">sex</span>, ethnicity <span class="op">=</span> <span class="va">mydata</span><span class="op">$</span><span class="va">ethnicity</span>,</span>
 <span>  creatinine_units <span class="op">=</span> <span class="st">"micromol/L"</span>,</span>
-<span>  <span class="co"># customize all labels for those used in the data frame if necessary</span></span>
-<span>  label_afroamerican <span class="op">=</span> <span class="fu"><a href="https://rdrr.io/r/base/c.html" class="external-link">c</a></span><span class="op">(</span><span class="st">"Black"</span><span class="op">)</span>,</span>
-<span>  label_sex_male <span class="op">=</span> <span class="fu"><a href="https://rdrr.io/r/base/c.html" class="external-link">c</a></span><span class="op">(</span><span class="st">"Male"</span><span class="op">)</span>, label_sex_female <span class="op">=</span> <span class="fu"><a href="https://rdrr.io/r/base/c.html" class="external-link">c</a></span><span class="op">(</span><span class="st">"Female"</span><span class="op">)</span></span>
+<span>  <span class="co"># customize all labels for those used in the data frame</span></span>
+<span>  <span class="co"># label(s) used to define male sex in the dataset</span></span>
+<span>  label_sex_male <span class="op">=</span> <span class="fu"><a href="https://rdrr.io/r/base/c.html" class="external-link">c</a></span><span class="op">(</span><span class="st">"Male"</span><span class="op">)</span>, </span>
+<span>  <span class="co"># label(s) used to define female sex in the dataset</span></span>
+<span>  label_sex_female <span class="op">=</span> <span class="fu"><a href="https://rdrr.io/r/base/c.html" class="external-link">c</a></span><span class="op">(</span><span class="st">"Female"</span><span class="op">)</span>,</span>
+<span>  <span class="co"># label used to define Afroamerican ethnicity in the dataset</span></span>
+<span>  label_afroamerican <span class="op">=</span> <span class="fu"><a href="https://rdrr.io/r/base/c.html" class="external-link">c</a></span><span class="op">(</span><span class="st">"Black"</span><span class="op">)</span></span>
 <span><span class="op">)</span> </span>
-<span><span class="co">#&gt; Warning in service.check_plausibility.age(age, max_age): There is 1 patient with negative values for age.  This value was substituted to NA.</span></span>
-<span><span class="co">#&gt; Warning in service.check_plausibility.age(age, max_age): There is 1 patient with age &gt;100 years.  This value was substituted to NA.</span></span>
-<span><span class="co">#&gt; There are 840 patients with age &lt;18 years.  These values were substituted to NA.</span></span>
+<span><span class="co">#&gt; Warning: For age the following incorrect values were detected and excluded from calculations (substituted with NA):</span></span>
+<span><span class="co">#&gt; 1 value is greater than 100</span></span>
+<span><span class="co">#&gt; 845 values are lower or equal than 18</span></span>
+<span><span class="co">#&gt; Use children-specific eGFR equations for children younger than 18 years</span></span>
+<span><span class="co">#&gt; Scientific-Tools.Org takes precision seriously.</span></span>
 <span></span>
 <span><span class="co"># show descriptive stat for the calculated values</span></span>
 <span><span class="co"># note that synthetic data set ckd.data contains input parameters for both adults and children, and since the CKD-EPI equation was developed and validated for adults only, the resulting eGFR values for children will be NA. Use children-specific eGFR equations when necessary.</span></span>
 <span><span class="fu"><a href="https://rdrr.io/r/base/summary.html" class="external-link">summary</a></span><span class="op">(</span><span class="va">mydata</span><span class="op">$</span><span class="va">ckdepi</span><span class="op">)</span></span>
 <span><span class="co">#&gt;    Min. 1st Qu.  Median    Mean 3rd Qu.    Max.    NA's </span></span>
-<span><span class="co">#&gt;   17.78   35.44   45.19   51.80   59.85  179.11     841</span></span></code></pre></div>
+<span><span class="co">#&gt;   17.78   35.42   45.03   51.56   59.81  179.11     846</span></span></code></pre></div>
 </div>
 </div>
 <div class="section level3">
@@ -259,7 +285,7 @@ the rest will be processed by the function.
 </li>
 <li>
 <strong>Flexible label handling for enhanced usability</strong>:<br>
-The function offers a high degree of flexibility by allowing you to
+Each function offers a high degree of flexibility by allowing you to
 define custom labels that match the labels used in your data frame. This
 ensures consistent interpretation of data without needing to modify the
 original dataset. Thus, you don’t need to decode labels in your data

@@ -7,7 +7,7 @@
 
     <a class="navbar-brand me-2" href="../index.html">kidney.epi</a>
 
-    <small class="nav-text text-muted me-auto" data-bs-toggle="tooltip" data-bs-placement="bottom" title="">1.3.0</small>
+    <small class="nav-text text-muted me-auto" data-bs-toggle="tooltip" data-bs-placement="bottom" title="">1.4.0</small>
 
 
     <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbar" aria-controls="navbar" aria-expanded="false" aria-label="Toggle navigation">
@@ -51,6 +51,66 @@
 
         </dt>
         <dd>A synthetic dataset contains variables for eGFR calculation.</dd>
+      </dl><dl><dt>
+
+          <code><a href="ckd.kdigo_category.albuminuria.html">ckd.kdigo_category.albuminuria()</a></code>
+
+        </dt>
+        <dd>Calculate KDIGO albuminuria categories</dd>
+      </dl><dl><dt>
+
+          <code><a href="ckd.kdigo_category.gfr.html">ckd.kdigo_category.gfr()</a></code>
+
+        </dt>
+        <dd>Calculate eGFR categories</dd>
+      </dl><dl><dt>
+
+          <code><a href="ckd.kdigo_category.proteinuria.html">ckd.kdigo_category.proteinuria()</a></code>
+
+        </dt>
+        <dd>Calculate proteinuria categories</dd>
+      </dl><dl><dt>
+
+          <code><a href="ckd.kdigo_category.risk.html">ckd.kdigo_category.risk()</a></code>
+
+        </dt>
+        <dd>Calculate KDIGO risk categories</dd>
+      </dl><dl><dt>
+
+          <code><a href="egfr.all_adults.cr.html">egfr.all_adults.cr()</a></code>
+
+        </dt>
+        <dd>Calculate eGFR by all creatinine-based equations for adults</dd>
+      </dl><dl><dt>
+
+          <code><a href="egfr.all_adults.cr_cys.html">egfr.all_adults.cr_cys()</a></code>
+
+        </dt>
+        <dd>Calculate eGFR by all creatinine-cystatin-based equations for adults</dd>
+      </dl><dl><dt>
+
+          <code><a href="egfr.all_adults.cys.html">egfr.all_adults.cys()</a></code>
+
+        </dt>
+        <dd>Calculate eGFR by all cystatin-based equations for adults</dd>
+      </dl><dl><dt>
+
+          <code><a href="egfr.bis.cr.html">egfr.bis.cr()</a></code>
+
+        </dt>
+        <dd>Calculate eGFR by the Berlin Initiative Study (BIS1) creatinine-based equation</dd>
+      </dl><dl><dt>
+
+          <code><a href="egfr.bis.cr_cys.html">egfr.bis.cr_cys()</a></code>
+
+        </dt>
+        <dd>Calculate eGFR by the Berlin Initiative Study (BIS2) creatinine-cystatin C-based equation</dd>
+      </dl><dl><dt>
+
+          <code><a href="egfr.cg.cr.html">egfr.cg.cr()</a></code>
+
+        </dt>
+        <dd>Calculate creatinine clearance by the Cockcroft-Gault equation</dd>
       </dl><dl><dt>
 
           <code><a href="egfr.ckdepi.cr.2009.html">egfr.ckdepi.cr.2009()</a></code>
@@ -131,10 +191,28 @@
         <dd>Calculate estimated glomerular filtration rate (eGFR) by MDRD equation</dd>
       </dl><dl><dt>
 
+          <code><a href="egfr.schwartz.cr.html">egfr.schwartz.cr()</a></code>
+
+        </dt>
+        <dd>Calculate eGFR by Schwartz creatinine-based equation (for children only, both "classic" bedside and "quadratic")</dd>
+      </dl><dl><dt>
+
+          <code><a href="egfr.schwartz.cr_cys.html">egfr.schwartz.cr_cys()</a></code>
+
+        </dt>
+        <dd>Calculate eGFR by Schwartz multivariate equation with cystatin C, ht/Scr, and BUN(for children only)</dd>
+      </dl><dl><dt>
+
+          <code><a href="egfr.schwartz.cys.html">egfr.schwartz.cys()</a></code>
+
+        </dt>
+        <dd>Calculate eGFR by Schwartz cystatin C-based equation (for children only)</dd>
+      </dl><dl><dt>
+
           <code><a href="egfr.schwartz.html">egfr.schwartz()</a></code>
 
         </dt>
-        <dd>Calculate eGFR by Schwartz equation (for children only, both "classic" and "quadratic")</dd>
+        <dd>Deprecated function name. Use specific functions egfr.schwartz.cr(), egfr.schwartz.cys(), egfr.schwartz.cr_cys().</dd>
       </dl><dl><dt>
 
           <code><a href="ktx.data.html">ktx.data</a></code>
@@ -182,25 +260,31 @@
           <code><a href="nephro.albuminuria_category.html">nephro.albuminuria_category()</a></code>
 
         </dt>
-        <dd>Calculate albuminuria categories</dd>
+        <dd>Legacy function to calculate albuminuria categories</dd>
       </dl><dl><dt>
 
           <code><a href="nephro.gfr_category.html">nephro.gfr_category()</a></code>
 
         </dt>
-        <dd>Calculate eGFR categories</dd>
+        <dd>Legacy function to calculate KDIGO GFR categories</dd>
       </dl><dl><dt>
 
           <code><a href="nephro.kdigo_risk_category.html">nephro.kdigo_risk_category()</a></code>
 
         </dt>
-        <dd>Calculate KDIGO risk categories</dd>
+        <dd>Legacy function to calculate KDIGO risk categories</dd>
       </dl><dl><dt>
 
           <code><a href="nephro.proteinuria_category.html">nephro.proteinuria_category()</a></code>
 
         </dt>
-        <dd>Calculate proteinuria categories</dd>
+        <dd>Legacy function to calculate proteinuria categories</dd>
+      </dl><dl><dt>
+
+          <code><a href="service.convert_bun.html">service.convert_bun()</a></code>
+
+        </dt>
+        <dd>Convert blood urea nitrogen values between measurement units.</dd>
       </dl><dl><dt>
 
           <code><a href="service.convert_creatinine.html">service.convert_creatinine()</a></code>

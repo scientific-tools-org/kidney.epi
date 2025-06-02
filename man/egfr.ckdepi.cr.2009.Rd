@@ -25,7 +25,7 @@ egfr.ckdepi.cr.2009(
 
 \item{ethnicity}{Vector. Ethnicity. If no ethnicity will be defined, the calculation will use coefficients for White subjects. Specify ethnicity if a study includes African-American subjects, and define the the values of variable in the parameter label_afroamerican.}
 
-\item{creatinine_units}{Character string. Units in which serum creatinne is expressed. Could be one of the following: "micromol/L", "mmol/L" or "mg/dL".}
+\item{creatinine_units}{Character string. Units in which serum creatinine is expressed. Could be one of the following: "micromol/L", "mmol/L" or "mg/dL".}
 
 \item{label_afroamerican}{List. Label(s) for Afroamerican ethnicity.}
 

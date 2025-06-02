@@ -8,6 +8,16 @@
 <url><loc>https://scientific-tools.org/portfolio-item/r-open-source-kidney-epi-package/index.html</loc></url>
 <url><loc>https://scientific-tools.org/portfolio-item/r-open-source-kidney-epi-package/LICENSE-text.html</loc></url>
 <url><loc>https://scientific-tools.org/portfolio-item/r-open-source-kidney-epi-package/reference/ckd.data.html</loc></url>
+<url><loc>https://scientific-tools.org/portfolio-item/r-open-source-kidney-epi-package/reference/ckd.kdigo_category.albuminuria.html</loc></url>
+<url><loc>https://scientific-tools.org/portfolio-item/r-open-source-kidney-epi-package/reference/ckd.kdigo_category.gfr.html</loc></url>
+<url><loc>https://scientific-tools.org/portfolio-item/r-open-source-kidney-epi-package/reference/ckd.kdigo_category.proteinuria.html</loc></url>
+<url><loc>https://scientific-tools.org/portfolio-item/r-open-source-kidney-epi-package/reference/ckd.kdigo_category.risk.html</loc></url>
+<url><loc>https://scientific-tools.org/portfolio-item/r-open-source-kidney-epi-package/reference/egfr.all_adults.cr.html</loc></url>
+<url><loc>https://scientific-tools.org/portfolio-item/r-open-source-kidney-epi-package/reference/egfr.all_adults.cr_cys.html</loc></url>
+<url><loc>https://scientific-tools.org/portfolio-item/r-open-source-kidney-epi-package/reference/egfr.all_adults.cys.html</loc></url>
+<url><loc>https://scientific-tools.org/portfolio-item/r-open-source-kidney-epi-package/reference/egfr.bis.cr.html</loc></url>
+<url><loc>https://scientific-tools.org/portfolio-item/r-open-source-kidney-epi-package/reference/egfr.bis.cr_cys.html</loc></url>
+<url><loc>https://scientific-tools.org/portfolio-item/r-open-source-kidney-epi-package/reference/egfr.cg.cr.html</loc></url>
 <url><loc>https://scientific-tools.org/portfolio-item/r-open-source-kidney-epi-package/reference/egfr.ckdepi.cr.2009.html</loc></url>
 <url><loc>https://scientific-tools.org/portfolio-item/r-open-source-kidney-epi-package/reference/egfr.ckdepi.cr.2021.html</loc></url>
 <url><loc>https://scientific-tools.org/portfolio-item/r-open-source-kidney-epi-package/reference/egfr.ckdepi.cr.html</loc></url>
@@ -21,6 +31,9 @@
 <url><loc>https://scientific-tools.org/portfolio-item/r-open-source-kidney-epi-package/reference/egfr.fas.cys.html</loc></url>
 <url><loc>https://scientific-tools.org/portfolio-item/r-open-source-kidney-epi-package/reference/egfr.lm.cr.html</loc></url>
 <url><loc>https://scientific-tools.org/portfolio-item/r-open-source-kidney-epi-package/reference/egfr.mdrd4.html</loc></url>
+<url><loc>https://scientific-tools.org/portfolio-item/r-open-source-kidney-epi-package/reference/egfr.schwartz.cr.html</loc></url>
+<url><loc>https://scientific-tools.org/portfolio-item/r-open-source-kidney-epi-package/reference/egfr.schwartz.cr_cys.html</loc></url>
+<url><loc>https://scientific-tools.org/portfolio-item/r-open-source-kidney-epi-package/reference/egfr.schwartz.cys.html</loc></url>
 <url><loc>https://scientific-tools.org/portfolio-item/r-open-source-kidney-epi-package/reference/egfr.schwartz.html</loc></url>
 <url><loc>https://scientific-tools.org/portfolio-item/r-open-source-kidney-epi-package/reference/index.html</loc></url>
 <url><loc>https://scientific-tools.org/portfolio-item/r-open-source-kidney-epi-package/reference/ktx.data.html</loc></url>
@@ -34,6 +47,7 @@
 <url><loc>https://scientific-tools.org/portfolio-item/r-open-source-kidney-epi-package/reference/nephro.gfr_category.html</loc></url>
 <url><loc>https://scientific-tools.org/portfolio-item/r-open-source-kidney-epi-package/reference/nephro.kdigo_risk_category.html</loc></url>
 <url><loc>https://scientific-tools.org/portfolio-item/r-open-source-kidney-epi-package/reference/nephro.proteinuria_category.html</loc></url>
+<url><loc>https://scientific-tools.org/portfolio-item/r-open-source-kidney-epi-package/reference/service.convert_bun.html</loc></url>
 <url><loc>https://scientific-tools.org/portfolio-item/r-open-source-kidney-epi-package/reference/service.convert_creatinine.html</loc></url>
 <url><loc>https://scientific-tools.org/portfolio-item/r-open-source-kidney-epi-package/reference/service.convert_cystatin.html</loc></url>
 </urlset>

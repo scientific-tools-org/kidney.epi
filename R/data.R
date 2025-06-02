@@ -25,7 +25,7 @@
 
 #' A synthetic dataset contains variables for eGFR calculation.
 #'
-#' A synthetic dataset contains variables for eGFR calculation for 1000 adults and 1000 children.
+#' A synthetic dataset with 1000 adults and 1000 children contains variables for eGFR calculation.
 #'
 #' Citation: Bikbov B. kidney.epi: Kidney-Related Functions for Clinical and Epidemiological Research. Scientific-Tools.Org, https://Scientific-Tools.Org. DOI: 10.32614/CRAN.package.kidney.epi
 #'

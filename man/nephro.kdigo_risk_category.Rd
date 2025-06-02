@@ -2,32 +2,16 @@
 % Please edit documentation in R/ckd_classify.R
 \name{nephro.kdigo_risk_category}
 \alias{nephro.kdigo_risk_category}
-\title{Calculate KDIGO risk categories}
+\title{Legacy function to calculate KDIGO risk categories}
 \usage{
-nephro.kdigo_risk_category(gfr_cat, alb_cat)
+nephro.kdigo_risk_category(...)
 }
 \arguments{
-\item{gfr_cat}{Character vector. eGFR categories coded as G1, G2, G3a, G3b, G4, G5.}
-
-\item{alb_cat}{Character vector. Albuminuria categories coded as A1, A2, A3.}
-}
-\value{
-string risk category.
+\item{...}{all arguments for the ckd.kdigo_category.risk() function.}
 }
 \description{
-Calculate KDIGO risk categories
+Legacy function to calculate KDIGO risk categories
 }
 \details{
-Calculate KDIGO risk of complications categories (Low, Moderate, High, Very high) based on eGFR and albuminuria grades.
-
-Citation: Bikbov B. kidney.epi: Kidney-Related Functions for Clinical and Epidemiological Research. Scientific-Tools.Org, https://Scientific-Tools.Org. DOI: 10.32614/CRAN.package.kidney.epi
-}
-\examples{
-# for a single patient
-nephro.kdigo_risk_category (gfr_cat = "G2", alb_cat = "A3")
-# for a dataset - see vignettes for details
-# nephro.kdigo_risk_category (gfr_cat = dta$gfr_cat, alb_cat = dta$alb_cat)
-}
-\author{
-Programming: Boris Bikbov https://www.linkedin.com/in/boris-bikbov.
+Legacy function to calculate KDIGO risk categories. Alias to the ckd.kdigo_category.risk() function. This function is for legacy use only.
 }
