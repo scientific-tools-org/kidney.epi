@@ -127,14 +127,12 @@ egfr.ckid_u25.cr <- function(
   k <- 
     ifelse(sex %in% label_sex_female, 
       ifelse(age >= 1 & age < 12, 36.1 * 1.008^(age - 12),
-        ifelse(age >= 12 & age < 15, 36.1 * 1.023^(age - 12),
-		  ifelse(age >= 15 & age <18 , 37.6,
-            41.4))),
+        ifelse(age >= 12 & age < 18, 36.1 * 1.023^(age - 12),
+            41.4)),
       ifelse(sex %in% label_sex_male,
         ifelse(age >= 1 & age < 12, 39 * 1.008^(age - 12),
-          ifelse(age >= 12 & age < 15, 39 * 1.045^(age - 12),
-		    ifelse(age >= 15 & age < 18, 41.8,
-              50.8))),
+          ifelse(age >= 12 & age < 18, 39 * 1.045^(age - 12),
+              50.8)),
         NA
   ))
 
@@ -245,7 +243,7 @@ egfr.ckid_u25.cys <- function(
     ifelse( age >= 1 & age < 12, 79.9 * 1.004^(age - 12),
       ifelse( age >= 12 & age < 15, 79.9 * 0.974^(age - 12),
         ifelse( age >= 15 & age < 18, 79.9 * 0.974^(age - 12),
-        41.4))),
+        68.3))),
   ifelse( sex %in% label_sex_male,
     ifelse( age >= 1 & age < 12, 87.2 * 1.011^(age - 15),
       ifelse( age >= 12 & age < 15, 87.2 * 1.011^(age - 15),
